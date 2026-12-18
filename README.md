@@ -14,7 +14,8 @@
  [Dataset Links](https://docs.google.com/spreadsheets/d/1W2xhP3hEiiUtf04lgmUmrB9TUgtVy84WZT19kOmu31U/edit?gid=0#gid=0)
 
 ## Updates
-* The Tree-D Fusion model is featured in the Venice Biennale 2025 “Re-Leaf” project, developed in collaboration with the MIT Senseable City Lab. 
+* The Tree-D Fusion model is featured in the Venice Biennale 2025 “Re-Leaf” project, developed in collaboration with the MIT Senseable City Lab.
+* Use this [repo](https://github.com/edisonlee0212/EvoEngine) for any simulation-related work, such as growth.
 
 
 ## Codes
